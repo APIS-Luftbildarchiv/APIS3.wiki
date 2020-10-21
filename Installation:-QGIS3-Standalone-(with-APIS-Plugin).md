@@ -23,4 +23,5 @@ SET PATH=%PYTHONHOME%;%PYTHONHOME%\Scripts;C:\Program Files\QGIS 3.14\bin;%PATH%
 cmd.exe
 ```
 5. Save your edits and close the text editor
-6. Run the bat file as an administrator (right click on the bat file and 'Run as Asminsitrator'). If Windows Defender 
+6. Run the cmd file as an administrator (right click on the bat file and 'Run as Asminsitrator'). If Windows Defender shows a warning, execute the file anyway.
+7. Run the command: python -m pip install PyPDF2
