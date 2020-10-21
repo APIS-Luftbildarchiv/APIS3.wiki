@@ -1,1 +1,1 @@
-# Installation of QGIS with the Standalone Installer
+# Install QGIS (Standalone)
