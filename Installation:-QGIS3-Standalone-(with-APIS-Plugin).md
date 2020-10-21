@@ -28,3 +28,5 @@ cmd.exe
 
 # Manually Install Exiv2 (to use EXIF Export/XMP writing in Image Dialog)
 1. Download Exiv2 build from: https://www.exiv2.org/download.html (Under Builds select: **2019msvc64 64 bit shared libraries (zip file)**)
+2. Unpack zip file
+3. ...
