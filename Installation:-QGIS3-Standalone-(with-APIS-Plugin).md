@@ -28,4 +28,4 @@ cmd.exe
 
 # Install Exiv2 (to use EXIF Export/XMP writing in Image Dialog)
 https://www.exiv2.org/download.html
-Builds: 2019msvc64 64 bit shared libraries
+Builds: 2019msvc64 64 bit shared libraries (zip file)
