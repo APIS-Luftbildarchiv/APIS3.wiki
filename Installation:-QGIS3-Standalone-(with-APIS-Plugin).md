@@ -25,3 +25,5 @@ cmd.exe
 5. Save your edits and close the text editor
 6. Run the cmd file as an administrator (right click on the bat file and 'Run as Asminsitrator'). If Windows Defender shows a warning, execute the file anyway.
 7. In the command prompt run the command: **python -m pip install PyPDF2**
+
+# Install Exiv2 (to use EXIF Export/XMP writing in Image Dialog)
