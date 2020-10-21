@@ -1,5 +1,26 @@
+# Before you start
+In general, I recommend to use and follow the Tutorial [Installation: QGIS3 with OSGeo4W (with APIS Plugin)](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/)
+
 # Install QGIS (Standalone)
 1. Download QGIS Standalone Installer (Latest release) from https://www.qgis.org/en/site/forusers/download.html
 2. Under Latest release (richest on features) choose ***QGIS Standalone Installer Version 3.X (64 bit)*** (or 32 bit if you have a 32 bit Windows)
 3. Run the installer (e.g., QGIS-OSGeo4W-3.14.16-2-Setup-x86_64.exe)
-4. 
+4. The Setup Wizard starts up > Next
+5. License Agreement > I Agree
+6. Choose Install Location: Use default folder > Next
+7. Choose Components: Leave as is > Install
+8. When done > Finish
+
+# Install additional Python modules used by APIS
+1. Download the file: apis_post_install_qgis3_standalone.bat
+2. Depending on the QGIS Version installed you might have to edit the bat file
+3. Open the bat file in a text editor (e.g. Sublime Text, Nodepad++, etc.)
+4. Update all the paths (see below) according to your QGIS installation. Most likely you have to update the QGIS version (compare to your file explorer) and maybe the Python version (e.g. Python38). Make sure the spaces are correct (between QGIS and the number)
+```
+SET PYTHONHOME=C:\Program Files\QGIS 3.14\apps\Python37
+SET PYTHONPATH=C:\Program Files\QGIS 3.14\apps\Python37\lib
+SET PATH=%PYTHONHOME%;%PYTHONHOME%\Scripts;C:\Program Files\QGIS 3.14\bin;%PATH%
+cmd.exe
+```
+5. Save your edits and close the text editor
+6. Run the bat file as an administrator (right click on the bat file and 'Run as Asminsitrator'). If Windows Defender 
