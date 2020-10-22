@@ -9,5 +9,5 @@
 [Installing, upgrading, and configuring APIS Plugin for QGIS](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/APIS-Plugin-(Install,-Upgrade,-Setup-Config))
 
 ## QGIS Misc
-[]()
+[How-To: Change the default Language of QGIS](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/How-To:-Change-the-default-Language-of-QGIS)
 []()
