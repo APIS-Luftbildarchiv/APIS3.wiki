@@ -1,5 +1,5 @@
 # Before you start
-In general, I recommend to use and follow the Tutorial [Installation: QGIS3 with OSGeo4W (with APIS Plugin)](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/)
+In general, I recommend to use and follow the Tutorial [Installation: QGIS3 with OSGeo4W (with APIS Plugin)](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/). However, it might be the case that the OSGeo4W (as it happens for the APIS Database Computer () when updating QGIS to the Version )
 
 # Install QGIS (Standalone)
 1. Download QGIS Standalone Installer (Latest release) from https://www.qgis.org/en/site/forusers/download.html
@@ -23,12 +23,12 @@ SET PATH=%PYTHONHOME%;%PYTHONHOME%\Scripts;C:\Program Files\QGIS 3.14\bin;%PATH%
 cmd.exe
 ```
 5. Save your edits and close the text editor
-6. Run the cmd file as an administrator (right click on the bat file and 'Run as Asminsitrator'). If Windows Defender shows a warning, execute the file anyway.
+6. Run the cmd file as an administrator (right click on the bat file and 'Run as Administrator'). If Windows Defender shows a warning, execute the file anyway.
 7. In the command prompt run the command: **python -m pip install PyPDF2**
 
 # Manually Install Exiv2 (to use EXIF Export/XMP writing in Image Dialog)
 _This step is only required to use the EXIF Export functionality in the Image Selection List Dialog._
 1. Download Exiv2 build from: https://www.exiv2.org/download.html (Under Builds select: **2019msvc64 64 bit shared libraries (zip file)**)
 2. Unpack zip file
-3. Within the extracted exiv2 folder **select and copy** (Ctrl/Strg + C) the folders **`bin`**, **`include`**, and **`lib`**
-4. Navigate to your QGIS installation folder (e.g., `C:\Program Files\QGIS 3.14`) and paste (Ctrl/Strg + V). Replace any existing files.
+3. Within the extracted exiv2 folder **select and copy** (`Ctrl/Strg + C`) the folders **`bin`**, **`include`**, and **`lib`**
+4. Navigate to your QGIS installation folder (e.g., `C:\Program Files\QGIS 3.14`) and paste (`Ctrl/Strg + V`). Replace any existing files.
