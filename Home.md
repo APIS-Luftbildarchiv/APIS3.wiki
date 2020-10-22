@@ -8,4 +8,6 @@
 ## APSI Plugin
 [Installing, upgrading, and configuring APIS Plugin for QGIS](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/APIS-Plugin-(Install,-Upgrade,-Setup-Config))
 
-
+## QGIS Misc
+[]()
+[]()
