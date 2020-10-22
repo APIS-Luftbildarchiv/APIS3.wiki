@@ -27,8 +27,8 @@ cmd.exe
 7. In the command prompt run the command: **python -m pip install PyPDF2**
 
 # Manually Install Exiv2 (to use EXIF Export/XMP writing in Image Dialog)
+_This step is only required to use the EXIF Export functionality in the Image Selection List Dialog._
 1. Download Exiv2 build from: https://www.exiv2.org/download.html (Under Builds select: **2019msvc64 64 bit shared libraries (zip file)**)
 2. Unpack zip file
-3. Within the extracted exiv2 folder **select and copy** (Ctrl/Strg + V) the folders **`bin`**, **`include`**, and **`lib`**
-4. Navigate to your QGIS installation folder (e.g., `C:\Program Files\QGIS 3.14`)
-4. copy bin
+3. Within the extracted exiv2 folder **select and copy** (Ctrl/Strg + C) the folders **`bin`**, **`include`**, and **`lib`**
+4. Navigate to your QGIS installation folder (e.g., `C:\Program Files\QGIS 3.14`) and paste (Ctrl/Strg + V). Replace any existing files.
