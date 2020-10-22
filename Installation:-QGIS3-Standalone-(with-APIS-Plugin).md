@@ -29,6 +29,6 @@ cmd.exe
 # Manually Install Exiv2 (to use EXIF Export/XMP writing in Image Dialog)
 1. Download Exiv2 build from: https://www.exiv2.org/download.html (Under Builds select: **2019msvc64 64 bit shared libraries (zip file)**)
 2. Unpack zip file
-3. Within the extracted exiv2 folder **select and copy** (Ctrl/Strg + V) the folder `**bin**`, `**include**`, and `**lib**`
-4. copy include
+3. Within the extracted exiv2 folder **select and copy** (Ctrl/Strg + V) the folders **`bin`**, **`include`**, and **`lib`**
+4. Navigate to your QGIS installation folder (e.g., `C:\Program Files\QGIS 3.14`)
 4. copy bin
