@@ -10,4 +10,4 @@
 
 ## QGIS Misc
 [How-To: Change the default Language of QGIS](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/How-To:-Change-the-default-Language-of-QGIS)
-[]()
+[Useful QGIS Plugins](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/Useful-QGIS-Plugins)
