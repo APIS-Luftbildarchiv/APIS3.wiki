@@ -5,6 +5,8 @@
 
 [Installation: QGIS3 Standalone (for APIS Plugin)](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/Installation:-QGIS3-Standalone-(for-APIS-Plugin))
 
+[Upgrade QGIS3 with OSGeo4W](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/Upgrade-QGIS3-with-OSGeo4W)
+
 ## APSI Plugin
 [Installing, upgrading, and configuring APIS Plugin for QGIS](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/APIS-Plugin-(Install,-Upgrade,-Setup-Config))
 
