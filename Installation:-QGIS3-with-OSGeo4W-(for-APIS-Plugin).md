@@ -35,3 +35,6 @@
 3. Download and install PyPDF2 (For PDF Merging):
     * type command: python -m pip install PyPDF2
     * Enter
+
+# APIS Plugin
+Next, install and configure the [APIS Plugin](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/APIS-Plugin-(Install,-Upgrade,-Setup-Config))
