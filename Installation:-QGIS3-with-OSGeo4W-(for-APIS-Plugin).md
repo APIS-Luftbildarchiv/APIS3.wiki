@@ -35,14 +35,12 @@
 15. Accept all **Licence Agreements** > Next
 16. **Download and Installation starts**. It might take a while and a few steps remain at the same progress (%) for a while - be patient :) When done click **Finish**.
 
-# Install additional Python Packages
-1. Open the OSGeo4W Shell (Desktop or under C:\OSGeo4W64\OSGeo4W.bat)
-2. Download and install pip:
-    * type command: easy_install pip
-    * Enter
-3. Download and install PyPDF2 (For PDF Merging):
-    * type command: python -m pip install PyPDF2
-    * Enter
+# Install additional Python modules used by APIS
+1.  To install additional python packages (e.g., PyPDF2 for printing), download and execute (double click) the CMD file: [apis_post_install_qgis3_osgeo4w.cmd](https://github.com/APIS-Luftbildarchiv/APIS3/blob/master/post_install/apis_post_install_qgis3_osgeo4w.cmd)
+
+2. Run the command **python -m pip install PyPDF2**
+
+**Note:** In case an alternative installation directory has been selected for OSGeo4W please amend the CMD file respectively.
 
 # APIS Plugin
 Next, install and configure the [APIS Plugin](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/APIS-Plugin-(Install,-Upgrade,-Setup-Config))
