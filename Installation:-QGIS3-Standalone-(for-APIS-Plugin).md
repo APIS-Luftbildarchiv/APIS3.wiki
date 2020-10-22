@@ -3,7 +3,7 @@ In general, I recommend to use and follow the Tutorial [Installation: QGIS3 with
 
 However, it might be the case that upgrading QGIS with the OSGeo4W installer does not properly work (as it happens for the APIS Database Computer when updating QGIS to 3.14.16 on 21-10-2020). The problem most likely was due to libraries from older installations. While it is recommended to remove the entire installation and make a fully clean installation, in this case it did not solve the problem (QGIS was compiled against GDAL 3.0.4 but was running against 3.0.2).
 
-However, there was no problems on other computers, why I recommend to follow the instructions of [Installation: QGIS3 with OSGeo4W (with APIS Plugin)](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/Installation:-QGIS3-with-OSGeo4W-(for-APIS-Plugin)) first. Only if there are problems with the installation follow the steps in this document. In this case, delete the OSGeo4W folder (most likely installed on the C-Drive).
+However, there were no problems on other computers, hence I recommend to follow the instructions of [Installation: QGIS3 with OSGeo4W (with APIS Plugin)](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/Installation:-QGIS3-with-OSGeo4W-(for-APIS-Plugin)) first. Only if there are problems with the installation follow the steps in this document. In this case, delete the OSGeo4W folder (most likely installed on the C-Drive).
 
 # Install QGIS (Standalone)
 1. Download QGIS Standalone Installer (Latest release) from https://www.qgis.org/en/site/forusers/download.html
