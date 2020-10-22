@@ -37,6 +37,7 @@
 
 # Install additional Python modules used by APIS
 1.  To install additional python packages (e.g., PyPDF2 for printing), download and execute (double click) the CMD file: [apis_post_install_qgis3_osgeo4w.cmd](https://github.com/APIS-Luftbildarchiv/APIS3/blob/master/post_install/apis_post_install_qgis3_osgeo4w.cmd)
+**Important:** when saving the CMD file (click the _raw_ button to get the file as plain text), make sure the extension is *.cmd and not *.txt! (Use All Files as file type in the save dialog and make sure the extension in the file name is correct).
 
 2. Run the command **python -m pip install PyPDF2**
 
