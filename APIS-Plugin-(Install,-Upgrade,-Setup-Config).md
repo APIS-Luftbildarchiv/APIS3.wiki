@@ -20,5 +20,5 @@ In QGIS:
 2. Open the filedialog with the ‘...’-icon > Select the APIS INI Config File
 3. OK
 
-**APIS INI Config file:** Different APIS versions have different INI files! The latest INI files are currently on `D:\APIS4QGIS\..._v3.ini` of the APIS Computer. Or available here: https://raw.githubusercontent.com/APIS-Luftbildarchiv/APIS3/master/config/config_apis_server_v3.ini (When saving the INI file, make sure the extension is *.iniand not *.txt! (Use All Files as file type in the save dialog and make sure the extension in the file name is correct).
+**APIS INI Config file:** Different APIS versions have different INI files! The latest INI files are currently on `D:\APIS4QGIS\..._v3.ini` of the APIS Computer. Or available here: https://raw.githubusercontent.com/APIS-Luftbildarchiv/APIS3/master/config/config_apis_server_v3.ini (When saving the INI file, make sure the extension is *.ini and not *.txt! (Use All Files as file type in the save dialog and make sure the extension in the file name is correct).
 To allow APIS to run as intended, make sure to change all the paths in the INI file accordingly.
