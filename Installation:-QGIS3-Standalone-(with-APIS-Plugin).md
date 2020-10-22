@@ -12,10 +12,11 @@ In general, I recommend to use and follow the Tutorial [Installation: QGIS3 with
 8. When done > Finish
 
 # Install additional Python modules used by APIS
-1. Download the file: apis_post_install_qgis3_standalone.cmd [apis_post_install_qgis3_standalone.cmd](https://raw.githubusercontent.com/APIS-Luftbildarchiv/APIS3/master/post_install/apis_post_install_qgis3_standalone.cmd) **Important:** when saving the cmd file, make sure the extention is *.cmd and not *.txt! (Use All Files as file type in the save dialog and make sure the extension in the file name is correct).
-2. Depending on the QGIS Version installed you might have to edit the bat file
-3. Open the bat file in a text editor (e.g. Sublime Text, Nodepad++, etc.)
-4. Update all the paths (see below) according to your QGIS installation. Most likely you have to update the QGIS version (compare to your file explorer) and maybe the Python version (e.g. Python38). Make sure the spaces are correct (between QGIS and the number)
+1. Close QGIS if open
+2. Download the file: apis_post_install_qgis3_standalone.cmd [apis_post_install_qgis3_standalone.cmd](https://raw.githubusercontent.com/APIS-Luftbildarchiv/APIS3/master/post_install/apis_post_install_qgis3_standalone.cmd) **Important:** when saving the cmd file, make sure the extention is *.cmd and not *.txt! (Use All Files as file type in the save dialog and make sure the extension in the file name is correct).
+3. Depending on the QGIS Version installed you might have to edit the bat file
+4. Open the bat file in a text editor (e.g. Sublime Text, Nodepad++, etc.)
+5. Update all the paths (see below) according to your QGIS installation. Most likely you have to update the QGIS version (compare to your file explorer) and maybe the Python version (e.g. Python38). Make sure the spaces are correct (between QGIS and the number)
 ```
 SET PYTHONHOME=C:\Program Files\QGIS 3.14\apps\Python37
 SET PYTHONPATH=C:\Program Files\QGIS 3.14\apps\Python37\lib
