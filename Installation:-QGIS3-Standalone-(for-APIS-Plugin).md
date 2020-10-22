@@ -17,7 +17,7 @@ However, there was no problems on other computers, why I recommend to follow the
 
 # Install additional Python modules used by APIS
 1. Close QGIS if open
-2. Download the file: [apis_post_install_qgis3_standalone.cmd](https://github.com/APIS-Luftbildarchiv/APIS3/blob/master/post_install/apis_post_install_qgis3_standalone.cmd) **Important:** when saving the cmd file (click the _raw _button to get the file as plain text), make sure the extention is *.cmd and not *.txt! (Use All Files as file type in the save dialog and make sure the extension in the file name is correct).
+2. Download the file: [apis_post_install_qgis3_standalone.cmd](https://github.com/APIS-Luftbildarchiv/APIS3/blob/master/post_install/apis_post_install_qgis3_standalone.cmd) **Important:** when saving the CMD file (click the _raw_ button to get the file as plain text), make sure the extention is *.cmd and not *.txt! (Use All Files as file type in the save dialog and make sure the extension in the file name is correct).
 3. Depending on the QGIS Version installed you might have to edit the bat file
 4. Open the bat file in a text editor (e.g. Sublime Text, Nodepad++, etc.)
 5. Update all the paths (see below) according to your QGIS installation. Most likely you have to update the QGIS version (compare to your file explorer) and maybe the Python version (e.g. Python38). Make sure the spaces are correct (between QGIS and the number)
