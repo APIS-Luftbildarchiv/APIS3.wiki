@@ -35,30 +35,3 @@
 3. Download and install PyPDF2 (For PDF Merging):
     * type command: python -m pip install PyPDF2
     * Enter
-
-# Connect the APIS Plugin Repository with QGIS
-The APIS Plugin Repository has to be connected with the Plugin Manager.
-
-Open QGIS:
-
-1. Plugins > Manage and Install Plugins … 
-2. Settings
-3. At the Bottom click Add…
-    - Name: APIS QGIS Plugin Repository
-    - URL: http://digitalcartography.org/qgisplugins/plugins.xml
-    - OK
-
-# Install APIS Plugin
-In QGIS:
-
-1. Plugins > Manage and Install Plugins … 
-2. All > Search: “APIS”
-3. Select APIS > Install plugin
-
-# Setup the Configuration of APIS in QGIS
-In QGIS:
-
-1. Database > APIS > Einstellungen (or use the wrench-icon in the interface)
-2. Open the Filedialog with the ‘...’-icon > Select the APIS INI Config File (Example File: https://github.com/APIS-Luftbildarchiv/APIS/blob/master/apis_config_server.ini)
-3. Finally make sure to load the Image Registry (contains all available Images/Orthos/HiRes Information)
-
