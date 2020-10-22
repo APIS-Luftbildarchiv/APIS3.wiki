@@ -38,3 +38,6 @@ _This step is only required to use the EXIF Export functionality in the Image Se
 3. Unpack zip file
 4. Within the extracted exiv2 folder **select and copy** (`Ctrl/Strg + C`) the folders **`bin`**, **`include`**, and **`lib`**
 5. Navigate to your QGIS installation folder (e.g., `C:\Program Files\QGIS 3.14`) and paste (`Ctrl/Strg + V`). Replace any existing files.
+
+# APIS Plugin
+Next, install and configure the [APIS Plugin](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/APIS-Plugin-(Install,-Upgrade,-Setup-Config))
