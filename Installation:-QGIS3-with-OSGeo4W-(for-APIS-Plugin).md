@@ -13,11 +13,15 @@
     * Libs -> **pyqt5**: Python bindings for Qt5.
     * Libs -> **qt5-devel**: Qt5 headers and libraries
     * Libs -> **gdal-mrsid**: MrSID Raster Plugin for GDAL
-    * Libs -> hdf
+    * Libs -> **hdf4**: The HDF4 library for ...
+    * Libs -> **hdf5**: The HDF5 library for ...
+    * Libs -> **gdal-hdf5**: HDF5 plugin for GDAL
     * Libs -> **python3-exifread**: ReadExif metadata from tiff and jpeg files.
-    * Libs ->  **exiv2**: Image metadata library
-
+    * Libs -> **exiv2**: Image metadata library
+    * Libs -> **exiv2-tools**: Image metadata library (tools)
     * Libs -> **python3-setuptools**: setuptools ...
+    * Libs -> **python3-pip**: The PyPA ...
+    * Libs -> **python3-requests**: Python HTTP ...
 
 11. To do so: use the Search Field (example for  Desktop -> **qgis**: QGIS Desktop):
     * Type ‘**qgis**’ into the **search field**
