@@ -1,5 +1,5 @@
 # Before you start
-In general, I recommend to use and follow the Tutorial [Installation: QGIS3 with OSGeo4W (with APIS Plugin)](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/). However, it might be the case that the OSGeo4W (as it happens for the APIS Database Computer () when updating QGIS to the Version )
+In general, I recommend to use and follow the Tutorial [Installation: QGIS3 with OSGeo4W (with APIS Plugin)](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/). However, it might be the case that the OSGeo4W installation does not properly work (as it happens for the APIS Database Computer when updating QGIS to 3.14.16 on 21-10-2020). While QGIS was compiled .However, there was no problems on other computers, why I recommend to follow the instructions of [Installation: QGIS3 with OSGeo4W (with APIS Plugin)](https://github.com/APIS-Luftbildarchiv/APIS3/wiki/) first
 
 # Install QGIS (Standalone)
 1. Download QGIS Standalone Installer (Latest release) from https://www.qgis.org/en/site/forusers/download.html
