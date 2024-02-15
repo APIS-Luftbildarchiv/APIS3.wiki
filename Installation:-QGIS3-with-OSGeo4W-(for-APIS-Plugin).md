@@ -17,7 +17,7 @@ However, there were no problems on other computers, hence I recommend to follow 
 9. Choose A Download Site > select **http://download.osgeo.org** > Next
 10. From the ***Select packages*** screen, select the following for installation:
     * Desktop -> **qgis**: QGIS Desktop
-    * Libs -> **pyqt5**: Python bindings for Qt5.
+    * Libs -> **python-pyqt5**: Python bindings for Qt5.
     * Libs -> **qt5-devel**: Qt5 headers and libraries
     * Libs -> **gdal-mrsid**: MrSID Raster Plugin for GDAL
     * Libs -> **hdf4**: The HDF4 library for ...
